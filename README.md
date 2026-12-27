@@ -1,1 +1,1 @@
-# SIMPLE-NOTE-MANAGER
+I accidentally created it 
